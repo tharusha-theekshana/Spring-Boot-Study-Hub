@@ -1,6 +1,6 @@
-package com.example.spring_boot_study_hub.web_socket.Dto;
+package com.example.spring_boot_study_hub.Dto;
 
-import com.example.spring_boot_study_hub.web_socket.Utils.Enums.MessageType;
+import com.example.spring_boot_study_hub.Utils.Enums.MessageType;
 import lombok.Builder;
 
 

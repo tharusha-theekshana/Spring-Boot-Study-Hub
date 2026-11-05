@@ -1,7 +1,7 @@
-package com.example.spring_boot_study_hub.web_socket.Configurations;
+package com.example.spring_boot_study_hub.Configurations;
 
-import com.example.spring_boot_study_hub.web_socket.Dto.ChatMessage;
-import com.example.spring_boot_study_hub.web_socket.Utils.Enums.MessageType;
+import com.example.spring_boot_study_hub.Dto.ChatMessage;
+import com.example.spring_boot_study_hub.Utils.Enums.MessageType;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.event.EventListener;

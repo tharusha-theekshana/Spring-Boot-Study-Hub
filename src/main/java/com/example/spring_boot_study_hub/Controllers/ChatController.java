@@ -1,6 +1,6 @@
-package com.example.spring_boot_study_hub.web_socket.Controllers;
+package com.example.spring_boot_study_hub.Controllers;
 
-import com.example.spring_boot_study_hub.web_socket.Dto.ChatMessage;
+import com.example.spring_boot_study_hub.Dto.ChatMessage;
 import org.springframework.messaging.handler.annotation.MessageMapping;
 import org.springframework.messaging.handler.annotation.Payload;
 import org.springframework.messaging.handler.annotation.SendTo;

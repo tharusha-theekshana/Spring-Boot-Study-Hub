@@ -1,4 +1,4 @@
-package com.example.spring_boot_study_hub.web_socket.Configurations;
+package com.example.spring_boot_study_hub.Configurations;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.messaging.simp.config.MessageBrokerRegistry;
