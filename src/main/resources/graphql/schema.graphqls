@@ -1,0 +1,31 @@
+# Operation Types: Query, Mutation, Subscription
+type Query {
+    books: [Book!]!
+    book(id: Int): Book!
+    authors: [Author!]!
+    author(id: Int!): Author
+    booksByAuthor(authorId: Int!): [Book!]!
+}
+
+type Mutation {
+    addBook(bookInput: BookInput): Book!
+}
+
+# Object output types
+type Book{
+    id: Int!
+    title : String!
+    author : Author
+}
+
+type Author{
+    id: Int!
+    name: String!
+    books: [Book!]!
+}
+
+# these are all output types
+input BookInput {
+    title: String!
+    authorId: Int!
+}
